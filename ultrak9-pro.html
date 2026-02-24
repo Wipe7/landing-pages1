@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="UltraK9 Pro — 9 Primal Nutrients to restore your dog's energy, digestion, coat, and vitality. 60-day money-back guarantee." />
+  <meta name="keywords" content="dog supplement, UltraK9 Pro, primal nutrients, dog health, dog vitality" />
+  <title>UltraK9 Pro™ | Give Your Dog The Life They Deserve</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #fdf8f2;
+      --warm: #f5ede0;
+      --accent: #c96b2a;
+      --accent-light: #e8924d;
+      --green: #4a7c59;
+      --green-light: #d4edda;
+      --text: #2d1f0f;
+      --muted: #7a6652;
+      --border: #e8d9c5;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Nunito', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-body); overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 16px 40px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(253,248,242,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.4rem; font-weight: 900;
+      color: var(--accent);
+      display: flex; align-items: center; gap: 8px;
+    }
+
+    .logo-paw { font-size: 1.2rem; }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: 0.9rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent); color: white !important;
+      padding: 10px 22px; border-radius: 50px;
+      font-weight: 700 !important; font-size: 0.875rem !important;
+      transition: background 0.2s, transform 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--accent-light); transform: translateY(-1px); }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+    .hamburger span { width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+
+    /* HERO */
+    #hero {
+      min-height: 100vh;
+      display: flex; align-items: center;
+      padding: 120px 40px 80px;
+      background: linear-gradient(135deg, #fdf8f2 0%, #f5ede0 60%, #e8d5be 100%);
+      position: relative; overflow: hidden;
+    }
+
+    #hero::before {
+      content: '🐾';
+      position: absolute; font-size: 300px; opacity: 0.04;
+      top: 50%; left: 55%; transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--green-light); color: var(--green);
+      padding: 6px 16px; border-radius: 50px;
+      font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.5px; text-transform: uppercase;
+      margin-bottom: 24px; border: 1px solid rgba(74,124,89,0.2);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 900; line-height: 1.1;
+      letter-spacing: -1px; margin-bottom: 20px;
+      color: var(--text);
+    }
+
+    h1 em { font-style: italic; color: var(--accent); }
+
+    .hero-sub {
+      font-size: 1.1rem; color: var(--muted);
+      line-height: 1.75; margin-bottom: 36px; font-weight: 400;
+    }
+
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+    .btn-main {
+      background: var(--accent); color: white;
+      padding: 18px 40px; border-radius: 50px;
+      font-weight: 700; font-size: 1.05rem;
+      font-family: var(--font-body); cursor: pointer; border: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 8px 30px rgba(201,107,42,0.35);
+    }
+    .btn-main:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(201,107,42,0.45); }
+
+    .btn-outline {
+      background: transparent; color: var(--accent);
+      padding: 18px 36px; border-radius: 50px;
+      font-weight: 700; font-size: 0.95rem;
+      font-family: var(--font-body); cursor: pointer;
+      border: 2px solid var(--accent); transition: all 0.2s;
+    }
+    .btn-outline:hover { background: var(--accent); color: white; }
+
+    .guarantee-note {
+      margin-top: 20px; font-size: 0.82rem; color: var(--muted);
+      display: flex; align-items: center; gap: 6px;
+    }
+
+    /* Hero visual */
+    .hero-visual {
+      display: flex; justify-content: center; align-items: center;
+      position: relative;
+    }
+
+    .product-card {
+      background: white; border-radius: 24px;
+      padding: 40px 36px; text-align: center;
+      box-shadow: 0 20px 80px rgba(0,0,0,0.1);
+      border: 1px solid var(--border);
+      max-width: 320px; width: 100%;
+      position: relative;
+    }
+
+    .product-emoji { font-size: 6rem; display: block; margin-bottom: 16px; }
+
+    .product-name {
+      font-family: var(--font-display);
+      font-size: 1.5rem; font-weight: 900; color: var(--accent); margin-bottom: 8px;
+    }
+
+    .product-tagline { color: var(--muted); font-size: 0.85rem; margin-bottom: 24px; }
+
+    .bottle-badge {
+      position: absolute; top: -16px; right: -16px;
+      background: var(--accent); color: white;
+      width: 72px; height: 72px; border-radius: 50%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-size: 0.62rem; font-weight: 800; text-transform: uppercase;
+      line-height: 1.2; text-align: center;
+      box-shadow: 0 4px 20px rgba(201,107,42,0.4);
+    }
+
+    .stars-row { color: #f59e0b; font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 4px; }
+    .stars-count { font-size: 0.8rem; color: var(--muted); }
+
+    .ingredients-list {
+      display: flex; flex-wrap: wrap; gap: 6px;
+      justify-content: center; margin-top: 16px;
+    }
+    .ingredient-tag {
+      background: var(--warm); color: var(--muted);
+      padding: 4px 10px; border-radius: 50px;
+      font-size: 0.72rem; font-weight: 600; border: 1px solid var(--border);
+    }
+
+    /* TRUST BAR */
+    .trust-bar {
+      background: var(--green); color: white;
+      padding: 16px 40px;
+      display: flex; justify-content: center; gap: 48px; flex-wrap: wrap;
+    }
+    .trust-item { font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+
+    /* SECTION BASE */
+    section { padding: 100px 40px; }
+
+    .section-tag {
+      font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px;
+      color: var(--accent); font-weight: 700; margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 900; line-height: 1.15; letter-spacing: -0.5px;
+      max-width: 580px; margin-bottom: 16px;
+    }
+
+    .section-sub { color: var(--muted); font-size: 1rem; max-width: 500px; line-height: 1.7; margin-bottom: 60px; }
+
+    /* BENEFITS */
+    #benefits { background: white; }
+
+    .benefits-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 32px; max-width: 1100px; margin: 0 auto;
+    }
+
+    .benefit-card {
+      background: var(--bg); border-radius: 20px;
+      padding: 36px 28px; border: 1px solid var(--border);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .benefit-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.08); }
+
+    .benefit-icon { font-size: 2.5rem; display: block; margin-bottom: 20px; }
+    .benefit-card h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; }
+    .benefit-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
+
+    /* HOW IT WORKS */
+    #how { background: var(--warm); }
+
+    .how-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+
+    .how-visual {
+      background: white; border-radius: 24px; padding: 40px;
+      box-shadow: 0 10px 50px rgba(0,0,0,0.08); border: 1px solid var(--border);
+    }
+
+    .how-step { display: flex; gap: 20px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .how-step:last-child { border-bottom: none; }
+    .step-num-circle {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--accent); color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1rem; flex-shrink: 0;
+      font-family: var(--font-display);
+    }
+    .step-content h4 { font-family: var(--font-display); font-weight: 700; margin-bottom: 4px; }
+    .step-content p { color: var(--muted); font-size: 0.88rem; line-height: 1.65; }
+
+    /* INGREDIENTS */
+    #ingredients { background: white; }
+
+    .ingredients-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 20px; max-width: 1000px; margin: 0 auto;
+    }
+
+    .ingredient-card {
+      border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+      transition: border-color 0.2s; background: var(--bg);
+    }
+    .ingredient-card:hover { border-color: var(--accent); }
+    .ing-icon { font-size: 1.8rem; margin-bottom: 12px; }
+    .ingredient-card h4 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .ingredient-card p { color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
+
+    /* TESTIMONIALS */
+    #testimonials { background: var(--warm); }
+
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1100px; margin: 0 auto; }
+
+    .testimonial-card {
+      background: white; border-radius: 20px; padding: 32px;
+      border: 1px solid var(--border);
+      transition: box-shadow 0.3s;
+    }
+    .testimonial-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
+
+    .stars { color: #f59e0b; font-size: 1rem; letter-spacing: 2px; margin-bottom: 12px; }
+    .testimonial-card blockquote { color: var(--text); font-size: 0.95rem; line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+    .author { display: flex; align-items: center; gap: 12px; }
+    .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--warm); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+    .author-name { font-weight: 700; font-size: 0.9rem; }
+    .author-dog { color: var(--muted); font-size: 0.8rem; }
+
+    /* PRICING */
+    #pricing { background: white; }
+
+    .pricing-inner { max-width: 900px; margin: 0 auto; }
+
+    .pricing-note {
+      background: var(--green-light); color: var(--green);
+      text-align: center; padding: 14px; border-radius: 12px;
+      font-size: 0.9rem; font-weight: 600; margin-bottom: 32px;
+      border: 1px solid rgba(74,124,89,0.2);
+    }
+
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+    .price-card {
+      border: 2px solid var(--border); border-radius: 20px; padding: 32px 24px;
+      text-align: center; transition: all 0.3s; position: relative;
+      background: var(--bg);
+    }
+    .price-card:hover { border-color: var(--accent); }
+    .price-card.featured { border-color: var(--accent); background: white; box-shadow: 0 16px 56px rgba(201,107,42,0.15); }
+
+    .popular-badge {
+      position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+      background: var(--accent); color: white;
+      padding: 4px 18px; border-radius: 50px;
+      font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+
+    .bottles-icon { font-size: 2.5rem; margin-bottom: 12px; }
+    .bottles-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+    .price-big { font-family: var(--font-display); font-size: 2.8rem; font-weight: 900; color: var(--accent); line-height: 1; }
+    .price-per { font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+    .price-original { font-size: 0.85rem; color: var(--muted); text-decoration: line-through; margin-bottom: 20px; }
+    .savings { background: var(--green-light); color: var(--green); padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; display: inline-block; margin-bottom: 20px; }
+
+    .btn-order {
+      width: 100%; padding: 14px; border-radius: 50px;
+      font-weight: 700; font-size: 0.95rem; cursor: pointer; border: none;
+      font-family: var(--font-body); transition: all 0.2s;
+    }
+    .btn-order-main { background: var(--accent); color: white; }
+    .btn-order-main:hover { background: var(--accent-light); }
+    .btn-order-outline { background: white; color: var(--accent); border: 2px solid var(--accent); }
+    .btn-order-outline:hover { background: var(--accent); color: white; }
+
+    .shipping-note { font-size: 0.75rem; color: var(--muted); margin-top: 10px; }
+
+    /* GUARANTEE */
+    .guarantee-section {
+      background: var(--warm); padding: 60px 40px; text-align: center;
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .guarantee-box {
+      max-width: 640px; margin: 0 auto;
+      background: white; border-radius: 24px; padding: 48px 40px;
+      border: 2px solid var(--green); box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+    }
+    .guarantee-icon { font-size: 4rem; margin-bottom: 20px; }
+    .guarantee-box h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 900; margin-bottom: 16px; color: var(--green); }
+    .guarantee-box p { color: var(--muted); font-size: 0.95rem; line-height: 1.75; }
+
+    /* FAQ */
+    #faq { background: white; }
+    .faq-list { max-width: 720px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-question {
+      width: 100%; text-align: left; background: none; border: none;
+      padding: 22px 0; font-family: var(--font-display);
+      font-size: 1.05rem; font-weight: 700; color: var(--text);
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+    }
+    .faq-answer { color: var(--muted); font-size: 0.92rem; line-height: 1.75; padding-bottom: 20px; display: none; }
+    .faq-answer.open { display: block; }
+    .faq-toggle { font-size: 1.4rem; color: var(--accent); transition: transform 0.3s; }
+    .faq-toggle.open { transform: rotate(45deg); }
+
+    /* FOOTER */
+    footer { background: var(--text); color: rgba(255,255,255,0.7); padding: 48px 40px; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 32px; }
+    .footer-logo { font-family: var(--font-display); font-size: 1.4rem; font-weight: 900; color: var(--accent); margin-bottom: 10px; }
+    .footer-tagline { font-size: 0.85rem; max-width: 260px; line-height: 1.6; }
+    .footer-links { display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a { font-size: 0.85rem; transition: color 0.2s; }
+    .footer-links a:hover { color: white; }
+    .footer-bottom { max-width: 1100px; margin: 32px auto 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.78rem; }
+
+    .disclaimer {
+      background: rgba(255,255,255,0.05); padding: 16px;
+      border-radius: 8px; margin-top: 16px; font-size: 0.72rem; line-height: 1.6;
+    }
+
+    /* ANIMATIONS */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* STICKY CTA */
+    .sticky-cta {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+      background: var(--accent); color: white;
+      padding: 14px 20px; text-align: center;
+      font-weight: 700; font-size: 0.95rem; cursor: pointer;
+      border: none; font-family: var(--font-body);
+      display: none; box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+      transition: background 0.2s;
+    }
+    .sticky-cta:hover { background: var(--accent-light); }
+    .sticky-cta.visible { display: block; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .benefits-grid { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .how-inner { grid-template-columns: 1fr; }
+      .ingredients-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      section { padding: 72px 20px; }
+      #hero { padding: 100px 20px 60px; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .ingredients-grid { grid-template-columns: 1fr; }
+      .trust-bar { gap: 20px; }
+      .footer-inner { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="logo"><span class="logo-paw">🐾</span> UltraK9 Pro</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#pricing">Order</a></li>
+      <li><a href="#pricing" class="nav-cta">Order Now →</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">✅ 9 Primal Nutrients · Made in USA</div>
+        <h1>Give Your Dog the <em>Vitality</em> They Were Born With</h1>
+        <p class="hero-sub">UltraK9 Pro's breakthrough primal nutrient formula clears toxins, restores energy, and helps your dog feel like a puppy again — in as little as 2 weeks.</p>
+        <div class="hero-actions">
+          <button class="btn-main" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">Claim Your Discount Now 🐶</button>
+          <button class="btn-outline" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">See How It Works</button>
+        </div>
+        <p class="guarantee-note">🛡️ 60-Day Money-Back Guarantee &nbsp;·&nbsp; Free Shipping on 6+ Bottles</p>
+      </div>
+      <div class="hero-visual">
+        <div class="product-card">
+          <div class="bottle-badge">60 Day<br/>Money<br/>Back</div>
+          <span class="product-emoji">🐕</span>
+          <div class="product-name">UltraK9 Pro™</div>
+          <div class="product-tagline">Primal Nutrient Liquid Drops</div>
+          <div class="stars-row">★★★★★</div>
+          <div class="stars-count">4.9/5 · 12,480+ happy dogs</div>
+          <div class="ingredients-list">
+            <span class="ingredient-tag">Ashwagandha</span>
+            <span class="ingredient-tag">Turmeric</span>
+            <span class="ingredient-tag">MCT Oil</span>
+            <span class="ingredient-tag">Ginseng</span>
+            <span class="ingredient-tag">Burdock Root</span>
+            <span class="ingredient-tag">Chicken Bone Broth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-item">🏭 Made in FDA-Approved Facility</div>
+    <div class="trust-item">🌿 100% Natural & Non-GMO</div>
+    <div class="trust-item">🔬 GMP Certified</div>
+    <div class="trust-item">🚀 Gluten & Soy Free</div>
+    <div class="trust-item">✅ Safe for All Breeds</div>
+  </div>
+
+  <!-- BENEFITS -->
+  <section id="benefits">
+    <div style="max-width:1100px;margin:0 auto;text-align:center;">
+      <p class="section-tag reveal">Why It Works</p>
+      <h2 class="section-title reveal" style="margin:0 auto 16px;">Watch Your Dog Transform in Just Weeks</h2>
+      <p class="section-sub reveal" style="margin:0 auto 60px;">Modern dog food is full of toxins, GMOs, and preservatives that block your dog's natural vitality. UltraK9 Pro clears it all and awakens their inner wolf.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">⚡</span>
+        <h3>Boundless Energy & Vitality</h3>
+        <p>Primal nutrients activate your dog's "wolf switch" — restoring the fierce, energetic spirit that's been buried under years of processed food. Most owners notice a difference in 1–2 weeks.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🍖</span>
+        <h3>Better Digestion & Less Bloating</h3>
+        <p>Say goodbye to gurgling stomachs and smelly stools. Our formula detoxifies the liver, kidneys, and gut, leading to firm, odor-free bowel movements dogs AND owners love.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">✨</span>
+        <h3>Shiny, Healthy Coat</h3>
+        <p>Nutritional deficiencies cause dull, dry fur. UltraK9 Pro's plant-based nutrients feed your dog's coat from the inside out — visible results in weeks, not months.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🦴</span>
+        <h3>Stronger Joints & Mobility</h3>
+        <p>MCT Oil and Turmeric work together to reduce inflammation, protect cartilage, and restore the spring in your dog's step — especially powerful for aging or arthritic dogs.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🧬</span>
+        <h3>Deep Organ Detox</h3>
+        <p>Commercial food contains hidden AGEs, hormones, and allergens that accumulate over years. UltraK9 Pro's nutrients flush your dog's liver, kidneys, and thyroid clean.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🛡️</span>
+        <h3>Immune System Boost</h3>
+        <p>Adaptogens like Ashwagandha and Ginseng strengthen your dog's natural defenses, helping them fight off infections, allergies, and seasonal illnesses year-round.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="how-inner">
+      <div>
+        <p class="section-tag reveal">How To Use</p>
+        <h2 class="section-title reveal">Simple. Delicious. Effective.</h2>
+        <p class="section-sub reveal" style="margin-bottom:0">UltraK9 Pro tastes like rich chicken bone broth. Your dog will beg for it.</p>
+      </div>
+      <div class="how-visual reveal">
+        <div class="how-step">
+          <div class="step-num-circle">1</div>
+          <div class="step-content">
+            <h4>Add to Any Meal</h4>
+            <p>Just add one full dropper of UltraK9 Pro directly to your dog's food — wet, dry, or homemade. Works with any diet.</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num-circle">2</div>
+          <div class="step-content">
+            <h4>Watch Them Love It</h4>
+            <p>The rich chicken bone broth flavor means your dog will finish every drop. No pill-hiding tricks required.</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num-circle">3</div>
+          <div class="step-content">
+            <h4>See Results in Weeks</h4>
+            <p>Week 1–2: More energy, shinier coat. Week 3–4: Better digestion, reduced inflammation. 2–3 months: Full transformation.</p>
+          </div>
+        </div>
+        <div class="how-step">
+          <div class="step-num-circle">4</div>
+          <div class="step-content">
+            <h4>Consistent Daily Use</h4>
+            <p>Best results come with daily use. The 6-bottle option is our most popular because it supports 6 full months of transformation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section id="ingredients" style="background: white;">
+    <div style="max-width:1000px;margin:0 auto;text-align:center;">
+      <p class="section-tag reveal">What's Inside</p>
+      <h2 class="section-title reveal" style="margin:0 auto 16px;">9 Primal Nutrients. Zero Fillers.</h2>
+      <p class="section-sub reveal" style="margin:0 auto 60px;">Every ingredient is plant-sourced, non-GMO, and tested for purity. No synthetic additives. No hidden chemicals.</p>
+    </div>
+    <div class="ingredients-grid">
+      <div class="ingredient-card reveal"><div class="ing-icon">🌿</div><h4>Ashwagandha</h4><p>Ancient adaptogen that calms stress, supports thyroid, and restores hormonal balance in dogs.</p></div>
+      <div class="ingredient-card reveal"><div class="ing-icon">🟡</div><h4>Turmeric (Curcumin)</h4><p>Powerful anti-inflammatory that reduces joint pain and protects heart health in aging dogs.</p></div>
+      <div class="ingredient-card reveal"><div class="ing-icon">🥥</div><h4>MCT Oil</h4><p>Amplifies turmeric absorption and supports joint mobility and healthy cartilage maintenance.</p></div>
+      <div class="ingredient-card reveal"><div class="ing-icon">🌱</div><h4>Ginseng</h4><p>Used for centuries in traditional medicine, ginseng restores vitality and energy at a cellular level.</p></div>
+      <div class="ingredient-card reveal"><div class="ing-icon">🌾</div><h4>Burdock Root</h4><p>Deep liver detoxifier with anti-inflammatory properties that improves digestion and immunity.</p></div>
+      <div class="ingredient-card reveal"><div class="ing-icon">🦴</div><h4>Chicken Bone Broth</h4><p>Makes UltraK9 Pro absolutely delicious while providing collagen and minerals for joint support.</p></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div style="max-width:1100px;margin:0 auto;text-align:center;">
+      <p class="section-tag reveal">Real Reviews</p>
+      <h2 class="section-title reveal" style="margin:0 auto 16px;">Over 12,000 Happy Dog Parents</h2>
+      <p class="section-sub reveal" style="margin:0 auto 60px;">Real stories from real owners who watched their dogs transform.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"My 10-year-old golden retriever was barely moving. After 3 weeks on UltraK9, she's running in the yard again. I cried happy tears."</blockquote>
+        <div class="author">
+          <div class="avatar">👩</div>
+          <div><div class="author-name">Sarah M., Texas</div><div class="author-dog">🐕 Bella, 10 years old</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"His coat went from patchy and dull to thick and shiny in under a month. My vet was genuinely surprised and asked what I was doing differently."</blockquote>
+        <div class="author">
+          <div class="avatar">👨</div>
+          <div><div class="author-name">Mike T., Florida</div><div class="author-dog">🐕 Max, 7 years old</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"The difference in her energy and digestion is remarkable. No more bloating, no more smelly poop. She literally runs to her bowl now."</blockquote>
+        <div class="author">
+          <div class="avatar">👩</div>
+          <div><div class="author-name">Jennifer R., California</div><div class="author-dog">🐕 Luna, 5 years old</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div style="max-width:900px;margin:0 auto;text-align:center;">
+      <p class="section-tag reveal">Pricing</p>
+      <h2 class="section-title reveal" style="margin:0 auto 16px;">Choose Your Package & Save Big</h2>
+      <p class="section-sub reveal" style="margin:0 auto 32px;">Stock is limited. Lock in your discounted price today.</p>
+    </div>
+    <div class="pricing-inner">
+      <div class="pricing-note reveal">🔥 97% of customers choose the 6-bottle bundle for maximum results and savings!</div>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <div class="bottles-icon">🍶</div>
+          <div class="bottles-label">1 Bottle · 30-Day Supply</div>
+          <div class="price-big">$69</div>
+          <div class="price-per">per bottle</div>
+          <div class="price-original">Regular Price: $99</div>
+          <button class="btn-order btn-order-outline" onclick="alert('Replace with your affiliate link!')">Order Now</button>
+          <p class="shipping-note">+ Small Shipping Fee</p>
+        </div>
+        <div class="price-card featured reveal">
+          <div class="popular-badge">🏆 Most Popular — Best Value</div>
+          <div class="bottles-icon">🍶🍶🍶🍶🍶🍶</div>
+          <div class="bottles-label">6 Bottles · 180-Day Supply</div>
+          <div class="price-big">$49</div>
+          <div class="price-per">per bottle · Total: $294</div>
+          <div class="price-original">Regular Price: $594</div>
+          <div class="savings">You Save $300!</div>
+          <button class="btn-order btn-order-main" onclick="alert('Replace with your affiliate link!')">Claim This Deal 🐶</button>
+          <p class="shipping-note">✅ FREE Shipping · + 2 Free Bonus eBooks</p>
+        </div>
+        <div class="price-card reveal">
+          <div class="bottles-icon">🍶🍶🍶</div>
+          <div class="bottles-label">3 Bottles · 90-Day Supply</div>
+          <div class="price-big">$59</div>
+          <div class="price-per">per bottle · Total: $177</div>
+          <div class="price-original">Regular Price: $297</div>
+          <div class="savings">You Save $120!</div>
+          <button class="btn-order btn-order-outline" onclick="alert('Replace with your affiliate link!')">Order Now</button>
+          <p class="shipping-note">+ Small Shipping Fee</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <div class="guarantee-section">
+    <div class="guarantee-box reveal">
+      <div class="guarantee-icon">🛡️</div>
+      <h2>60-Day Money-Back Guarantee</h2>
+      <p>We're so confident in UltraK9 Pro that we offer a full 60-day, no-questions-asked money-back guarantee. If you don't see a transformation in your dog, just email us and we'll refund every cent — no hassle, no hoops.</p>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div style="max-width:720px;margin:0 auto;text-align:center;margin-bottom:48px;">
+      <p class="section-tag reveal">FAQ</p>
+      <h2 class="section-title reveal" style="margin:0 auto;">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Is UltraK9 Pro safe for all dogs? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">Yes! UltraK9 Pro is formulated for all breeds and ages. It's 100% natural, non-GMO, and free from artificial additives. We recommend consulting your vet if your dog has an existing medical condition or takes medication.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How long until I see results? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">Most dog owners report visible improvements in coat shine and energy within 1–2 weeks. Full transformation in digestion, joint health, and vitality typically takes 2–3 months of consistent daily use.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I give it to my dog? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">Simply add one full dropper to your dog's food — wet, dry, or homemade. The chicken bone broth flavor makes it irresistible. You can also drop it directly into your dog's mouth.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What if my dog doesn't respond? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">You're fully covered by our 60-day money-back guarantee. If you don't see the results you expected, just contact our support team and we'll issue a full refund — no questions asked.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Where is UltraK9 Pro made? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">UltraK9 Pro is proudly manufactured in the USA in an FDA-approved, GMP-certified facility, adhering to the highest safety and quality standards.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">🐾 UltraK9 Pro™</div>
+        <p class="footer-tagline">Restoring your dog's primal vitality with 9 natural nutrients. Made in the USA.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#benefits">Benefits</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Order Now</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 UltraK9 Pro™. All Rights Reserved.</p>
+      <div class="disclaimer">
+        These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Individual results may vary. Please consult your veterinarian before introducing any new supplement to your dog's diet.
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA -->
+  <button class="sticky-cta" id="sticky-cta" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+    🐶 Claim Your Discount — Up to 50% OFF Today Only!
+  </button>
+
+  <script>
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 80);
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => obs.observe(el));
+
+    // Sticky CTA
+    const sticky = document.getElementById('sticky-cta');
+    window.addEventListener('scroll', () => {
+      sticky.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    // FAQ
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const toggle = btn.querySelector('.faq-toggle');
+      answer.classList.toggle('open');
+      toggle.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

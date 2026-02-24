@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover the AI-powered system that helps everyday people pick smarter lottery numbers. 60-day money-back guarantee." />
+  <meta name="keywords" content="lottery system, lottery strategy, win lottery, lottery prediction, lottery numbers" />
+  <title>Lottery Winning System | The Strategy That Changes Everything</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0900;
+      --surface: #140f00;
+      --surface2: #1a1500;
+      --gold: #f5c518;
+      --gold2: #ffd966;
+      --gold3: #c8960c;
+      --green: #00b84c;
+      --text: #fdf8ee;
+      --muted: #9a8860;
+      --border: rgba(245,197,24,0.12);
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-body); overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+
+    /* SPARKLE BG */
+    body::before {
+      content: '';
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(245,197,24,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 30% at 80% 20%, rgba(255,217,102,0.04) 0%, transparent 50%);
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 18px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(13,9,0,0.88); backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.3rem; font-weight: 800; font-style: italic;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      display: flex; align-items: center; gap: 8px;
+    }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: 0.875rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: #0d0900 !important; padding: 10px 22px; border-radius: 6px;
+      font-weight: 700 !important; font-size: 0.85rem !important;
+      transition: opacity 0.2s, transform 0.2s !important;
+    }
+    .nav-cta:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+    .hamburger span { width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+
+    /* HERO */
+    #hero {
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 120px 40px 100px;
+      text-align: center; position: relative; overflow: hidden;
+    }
+
+    /* Lottery balls animation */
+    .floating-ball {
+      position: absolute; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 800;
+      opacity: 0.06; pointer-events: none;
+      animation: float linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(0deg); }
+      100% { transform: translateY(-100px) rotate(360deg); }
+    }
+
+    .hero-inner { max-width: 860px; margin: 0 auto; position: relative; z-index: 1; }
+
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(245,197,24,0.1); border: 1px solid rgba(245,197,24,0.2);
+      color: var(--gold); padding: 6px 18px; border-radius: 4px;
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+
+    .hero-tag-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse-gold 2s infinite; }
+    @keyframes pulse-gold { 0%,100% { opacity:1; box-shadow:0 0 0 0 rgba(245,197,24,0.4); } 50% { opacity:0.7; box-shadow:0 0 0 6px rgba(245,197,24,0); } }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
+      font-weight: 900; line-height: 1.05;
+      letter-spacing: -1px; margin-bottom: 10px;
+    }
+
+    h1 .gold-text {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold2) 50%, var(--gold) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    h1 em { font-style: italic; }
+
+    .hero-sub-big {
+      font-family: var(--font-display);
+      font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+      font-weight: 700; font-style: italic;
+      color: var(--muted); margin-bottom: 24px; margin-top: 16px;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem; color: var(--muted); line-height: 1.8;
+      max-width: 620px; margin: 0 auto 44px; font-weight: 300;
+    }
+    .hero-sub strong { color: var(--gold2); font-weight: 600; }
+
+    .btn-win {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold2) 50%, var(--gold) 100%);
+      background-size: 200% auto;
+      color: #0d0900; padding: 22px 56px; border-radius: 8px;
+      font-weight: 800; font-size: 1.15rem; font-family: var(--font-body);
+      cursor: pointer; border: none; letter-spacing: 0.5px;
+      transition: background-position 0.4s, transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 12px 48px rgba(245,197,24,0.35);
+      animation: shimmer 3s linear infinite;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 0% center; }
+      50% { background-position: 100% center; }
+      100% { background-position: 0% center; }
+    }
+
+    .btn-win:hover { transform: translateY(-4px); box-shadow: 0 18px 60px rgba(245,197,24,0.5); }
+
+    .hero-secondary { margin-top: 16px; font-size: 0.82rem; color: var(--muted); }
+
+    /* TICKET STUB VISUAL */
+    .ticket-visual {
+      margin: 60px auto 0;
+      max-width: 480px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 32px;
+      position: relative;
+      box-shadow: 0 0 80px rgba(245,197,24,0.08), 0 40px 80px rgba(0,0,0,0.5);
+    }
+
+    .ticket-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .ticket-title { font-family: var(--font-display); font-size: 1rem; font-weight: 800; font-style: italic; color: var(--gold); }
+    .ticket-id { font-size: 0.72rem; color: var(--muted); }
+
+    .lottery-numbers { display: flex; gap: 12px; justify-content: center; margin-bottom: 20px; }
+    .lottery-ball {
+      width: 52px; height: 52px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: 1.2rem; font-weight: 800;
+      color: #0d0900;
+      box-shadow: inset 0 -4px 8px rgba(0,0,0,0.3), 0 4px 16px rgba(245,197,24,0.3);
+    }
+    .ball-gold { background: linear-gradient(135deg, var(--gold), var(--gold2)); }
+    .ball-red { background: linear-gradient(135deg, #e83030, #ff6060); }
+
+    .ticket-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); margin-bottom: 8px; text-align: center; }
+
+    .ai-badge {
+      display: flex; align-items: center; gap: 10px; justify-content: center;
+      background: rgba(0,184,76,0.08); border: 1px solid rgba(0,184,76,0.2);
+      color: var(--green); padding: 10px 20px; border-radius: 8px; margin-top: 16px;
+      font-size: 0.82rem; font-weight: 600;
+    }
+
+    /* WINNERS TICKER */
+    .winners-ticker {
+      background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 0; overflow: hidden; height: 52px; display: flex; align-items: center;
+    }
+
+    .ticker-label {
+      background: var(--gold); color: #0d0900;
+      padding: 0 20px; height: 100%; display: flex; align-items: center;
+      font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px;
+      white-space: nowrap; flex-shrink: 0;
+    }
+
+    .ticker-track {
+      display: flex; animation: ticker 30s linear infinite;
+      padding-left: 40px;
+    }
+
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    .ticker-item {
+      white-space: nowrap; padding: 0 40px;
+      font-size: 0.82rem; color: var(--muted);
+      border-right: 1px solid var(--border); display: flex; align-items: center; gap: 8px;
+    }
+    .ticker-win { color: var(--green); font-weight: 700; }
+
+    /* SOCIAL PROOF NUMBERS */
+    .proof-bar {
+      background: var(--surface2); padding: 60px 40px; border-bottom: 1px solid var(--border);
+    }
+    .proof-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; text-align: center; }
+    .proof-num { font-family: var(--font-display); font-size: 2.5rem; font-weight: 800; font-style: italic; background: linear-gradient(135deg, var(--gold), var(--gold2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; }
+    .proof-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-top: 6px; }
+
+    /* HOW */
+    section { padding: 100px 40px; position: relative; z-index: 1; }
+
+    .section-sup {
+      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 3px;
+      color: var(--gold); font-weight: 700; margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      font-weight: 900; line-height: 1.1; letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .section-sub { color: var(--muted); font-size: 0.98rem; line-height: 1.8; max-width: 520px; font-weight: 300; }
+
+    /* HOW IT WORKS */
+    #how { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; max-width: 1100px; margin: 0 auto; }
+
+    .steps { display: flex; flex-direction: column; gap: 0; }
+
+    .step-item {
+      display: flex; gap: 20px; padding: 28px 0;
+      border-bottom: 1px solid var(--border); position: relative;
+    }
+    .step-item:last-child { border-bottom: none; }
+
+    .step-number {
+      font-family: var(--font-display); font-size: 3rem; font-weight: 900; font-style: italic;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      line-height: 1; flex-shrink: 0; width: 60px;
+    }
+
+    .step-content h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin-bottom: 8px; }
+    .step-content p { color: var(--muted); font-size: 0.9rem; line-height: 1.7; font-weight: 300; }
+
+    .how-visual {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 40px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    .analysis-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 20px; }
+
+    .bar-row { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .bar-num { font-family: var(--font-display); font-weight: 700; font-size: 1rem; width: 32px; color: var(--gold2); flex-shrink: 0; }
+    .bar-track { flex: 1; background: rgba(255,255,255,0.05); border-radius: 4px; height: 10px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--gold3), var(--gold)); animation: grow 1.5s ease-out forwards; transform-origin: left; }
+    @keyframes grow { from { width: 0 !important; } }
+    .bar-pct { font-size: 0.75rem; color: var(--muted); width: 36px; text-align: right; flex-shrink: 0; }
+
+    .prediction-box {
+      background: rgba(245,197,24,0.06); border: 1px solid rgba(245,197,24,0.15);
+      border-radius: 12px; padding: 20px; margin-top: 24px; text-align: center;
+    }
+    .pred-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 16px; }
+    .pred-numbers { display: flex; gap: 8px; justify-content: center; }
+    .pred-ball { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--gold), var(--gold2)); display: flex; align-items: center; justify-content: center; color: #0d0900; font-weight: 800; font-size: 1rem; font-family: var(--font-display); }
+
+    /* WINNERS */
+    #winners { background: var(--bg); }
+
+    .winners-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1100px; margin: 60px auto 0; }
+
+    .winner-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 32px;
+      position: relative; overflow: hidden; transition: border-color 0.3s;
+    }
+    .winner-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .winner-card:hover { border-color: rgba(245,197,24,0.3); }
+
+    .winner-amount { font-family: var(--font-display); font-size: 2rem; font-weight: 900; font-style: italic; color: var(--gold); margin-bottom: 4px; }
+    .winner-date { font-size: 0.78rem; color: var(--muted); margin-bottom: 16px; }
+    .winner-quote { color: var(--text); font-size: 0.9rem; line-height: 1.7; font-weight: 300; font-style: italic; margin-bottom: 20px; }
+    .winner-author { display: flex; align-items: center; gap: 12px; }
+    .winner-avatar { width: 42px; height: 42px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; background: rgba(245,197,24,0.08); }
+    .winner-name { font-weight: 700; font-size: 0.88rem; }
+    .winner-state { color: var(--muted); font-size: 0.78rem; }
+
+    /* WHAT YOU GET */
+    #what { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .what-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; max-width: 1100px; margin: 0 auto; align-items: center; }
+
+    .package-visual {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 40px;
+    }
+
+    .package-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; font-style: italic; color: var(--gold); margin-bottom: 8px; }
+    .package-sub { color: var(--muted); font-size: 0.82rem; margin-bottom: 24px; }
+
+    .package-items { display: flex; flex-direction: column; gap: 16px; }
+    .pkg-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 16px; background: rgba(245,197,24,0.04); border: 1px solid rgba(245,197,24,0.1);
+      border-radius: 10px;
+    }
+    .pkg-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .pkg-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
+    .pkg-desc { color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+
+    .what-content .features-list { display: flex; flex-direction: column; gap: 14px; margin-top: 32px; }
+    .feature-item { display: flex; gap: 12px; }
+    .feature-check { color: var(--green); font-size: 1.1rem; margin-top: 1px; flex-shrink: 0; }
+    .feature-item h4 { font-weight: 600; font-size: 0.9rem; margin-bottom: 3px; }
+    .feature-item p { color: var(--muted); font-size: 0.82rem; line-height: 1.55; }
+
+    /* PRICING */
+    #pricing { background: var(--bg); }
+
+    .pricing-center { max-width: 640px; margin: 0 auto; }
+
+    .price-main {
+      background: var(--surface); border: 2px solid rgba(245,197,24,0.3); border-radius: 24px;
+      padding: 56px 48px; text-align: center; margin: 60px auto 0;
+      box-shadow: 0 0 80px rgba(245,197,24,0.06), 0 40px 80px rgba(0,0,0,0.4);
+      position: relative;
+    }
+
+    .price-badge {
+      position: absolute; top: -16px; left: 50%; transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: #0d0900; padding: 6px 24px; border-radius: 6px;
+      font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .was-price { font-size: 1rem; color: var(--muted); text-decoration: line-through; margin-bottom: 8px; }
+    .now-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 8px; }
+    .price-big { font-family: var(--font-display); font-size: 5rem; font-weight: 900; font-style: italic; background: linear-gradient(135deg, var(--gold), var(--gold2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: 4px; }
+    .price-note { color: var(--muted); font-size: 0.85rem; margin-bottom: 32px; }
+
+    .btn-win-big {
+      display: block; width: 100%;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold2) 50%, var(--gold) 100%);
+      background-size: 200% auto; animation: shimmer 3s linear infinite;
+      color: #0d0900; padding: 22px; border-radius: 10px;
+      font-weight: 800; font-size: 1.1rem; font-family: var(--font-body);
+      cursor: pointer; border: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 8px 40px rgba(245,197,24,0.4);
+    }
+    .btn-win-big:hover { transform: translateY(-4px); box-shadow: 0 14px 56px rgba(245,197,24,0.55); }
+
+    .included-list { margin-top: 28px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+    .inc-item { display: flex; gap: 10px; font-size: 0.88rem; }
+    .inc-check { color: var(--green); flex-shrink: 0; }
+
+    .guarantee-stripe {
+      background: rgba(0,184,76,0.06); border: 1px solid rgba(0,184,76,0.15);
+      border-radius: 10px; padding: 18px; margin-top: 24px; text-align: center;
+      font-size: 0.85rem; color: var(--green); font-weight: 600;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+    }
+
+    /* FAQ */
+    #faq { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .faq-list { max-width: 720px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-question { width: 100%; text-align: left; background: none; border: none; padding: 22px 0; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-answer { color: var(--muted); font-size: 0.9rem; line-height: 1.75; padding-bottom: 20px; display: none; font-weight: 300; }
+    .faq-answer.open { display: block; }
+    .faq-toggle { font-size: 1.4rem; color: var(--gold); transition: transform 0.3s; }
+    .faq-toggle.open { transform: rotate(45deg); }
+
+    /* FOOTER */
+    footer { background: var(--surface2); border-top: 1px solid var(--border); padding: 56px 40px 32px; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; }
+    .footer-logo { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; font-style: italic; background: linear-gradient(135deg, var(--gold), var(--gold2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 10px; }
+    .footer-tagline { color: var(--muted); font-size: 0.85rem; max-width: 260px; line-height: 1.6; }
+    .footer-col h4 { color: var(--gold); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 16px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col li a { color: var(--muted); font-size: 0.85rem; transition: color 0.2s; }
+    .footer-col li a:hover { color: var(--text); }
+    .footer-bottom { max-width: 1100px; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; }
+    .disclaimer { margin-top: 12px; line-height: 1.6; background: rgba(255,255,255,0.02); padding: 14px; border-radius: 8px; font-size: 0.72rem; }
+
+    /* ANIMATIONS */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* STICKY CTA */
+    .sticky-cta {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: #0d0900; padding: 15px 20px; text-align: center;
+      font-weight: 800; font-size: 0.95rem; cursor: pointer;
+      border: none; font-family: var(--font-body);
+      display: none; box-shadow: 0 -4px 30px rgba(245,197,24,0.3);
+    }
+    .sticky-cta.visible { display: block; }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .proof-inner { grid-template-columns: repeat(2, 1fr); }
+      .how-grid { grid-template-columns: 1fr; }
+      .winners-grid { grid-template-columns: 1fr; }
+      .what-grid { grid-template-columns: 1fr; }
+      .pricing-center { max-width: 100%; }
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      section { padding: 72px 20px; }
+      #hero { padding: 100px 20px 80px; }
+      .price-main { padding: 48px 24px; }
+      .proof-inner { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING BALLS (bg decoration) -->
+  <div class="floating-ball" style="width:120px;height:120px;font-size:2.5rem;color:#f5c518;left:5%;animation-duration:25s;animation-delay:0s;">7</div>
+  <div class="floating-ball" style="width:80px;height:80px;font-size:1.8rem;color:#ffd966;left:85%;animation-duration:20s;animation-delay:5s;">42</div>
+  <div class="floating-ball" style="width:100px;height:100px;font-size:2rem;color:#f5c518;left:50%;animation-duration:18s;animation-delay:10s;">13</div>
+  <div class="floating-ball" style="width:60px;height:60px;font-size:1.4rem;color:#ffd966;left:20%;animation-duration:30s;animation-delay:7s;">28</div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="logo">🍀 LotteryEdge™</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#winners">Winners</a></li>
+      <li><a href="#what">What You Get</a></li>
+      <li><a href="#pricing">Get Access</a></li>
+      <li><a href="#pricing" class="nav-cta">Try Risk-Free</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag"><span class="hero-tag-dot"></span> AI-Powered Lottery System · Backed by Data</div>
+      <h1>Stop <em>Guessing.</em><br/>Start <span class="gold-text">Winning.</span></h1>
+      <p class="hero-sub-big">What if your lottery numbers weren't random?</p>
+      <p class="hero-sub">Our proprietary algorithm analyzes <strong>decades of lottery draw data</strong>, frequency patterns, and statistical models to generate smarter number selections — giving you the best possible edge every single draw.</p>
+      <button class="btn-win" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">🍀 Get My Winning Numbers Now</button>
+      <p class="hero-secondary">⚡ Instant digital access · 🛡️ 60-Day Money-Back Guarantee</p>
+
+      <div class="ticket-visual reveal">
+        <div class="ticket-header">
+          <div class="ticket-title">🍀 LotteryEdge™ Smart Pick</div>
+          <div class="ticket-id">AI Analysis #7492</div>
+        </div>
+        <div class="ticket-label">Today's Smart Selection</div>
+        <div class="lottery-numbers">
+          <div class="lottery-ball ball-gold">7</div>
+          <div class="lottery-ball ball-gold">14</div>
+          <div class="lottery-ball ball-gold">23</div>
+          <div class="lottery-ball ball-gold">31</div>
+          <div class="lottery-ball ball-gold">42</div>
+          <div class="lottery-ball ball-red">9</div>
+        </div>
+        <div class="ai-badge">🤖 AI Confidence Score: 94.7% · Based on 42,000+ historical draws</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINNERS TICKER -->
+  <div class="winners-ticker">
+    <div class="ticker-label">🏆 Recent Winners</div>
+    <div class="ticker-track">
+      <div class="ticker-item">🎉 <strong>Robert M.</strong> — Ohio — <span class="ticker-win">$28,400</span> — Powerball</div>
+      <div class="ticker-item">🎉 <strong>Linda K.</strong> — California — <span class="ticker-win">$14,200</span> — Mega Millions</div>
+      <div class="ticker-item">🎉 <strong>Dave T.</strong> — Texas — <span class="ticker-win">$7,500</span> — State Lottery</div>
+      <div class="ticker-item">🎉 <strong>Susan W.</strong> — Florida — <span class="ticker-win">$52,000</span> — Powerball</div>
+      <div class="ticker-item">🎉 <strong>Mike R.</strong> — New York — <span class="ticker-win">$11,800</span> — Pick 6</div>
+      <!-- duplicate for seamless loop -->
+      <div class="ticker-item">🎉 <strong>Robert M.</strong> — Ohio — <span class="ticker-win">$28,400</span> — Powerball</div>
+      <div class="ticker-item">🎉 <strong>Linda K.</strong> — California — <span class="ticker-win">$14,200</span> — Mega Millions</div>
+      <div class="ticker-item">🎉 <strong>Dave T.</strong> — Texas — <span class="ticker-win">$7,500</span> — State Lottery</div>
+      <div class="ticker-item">🎉 <strong>Susan W.</strong> — Florida — <span class="ticker-win">$52,000</span> — Powerball</div>
+      <div class="ticker-item">🎉 <strong>Mike R.</strong> — New York — <span class="ticker-win">$11,800</span> — Pick 6</div>
+    </div>
+  </div>
+
+  <!-- PROOF NUMBERS -->
+  <div class="proof-bar">
+    <div class="proof-inner">
+      <div class="reveal"><div class="proof-num">127K+</div><div class="proof-label">Active Members</div></div>
+      <div class="reveal"><div class="proof-num">$4.2M+</div><div class="proof-label">Member Winnings</div></div>
+      <div class="reveal"><div class="proof-num">42,000+</div><div class="proof-label">Draws Analyzed</div></div>
+      <div class="reveal"><div class="proof-num">4.8★</div><div class="proof-label">Average Rating</div></div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="how-grid">
+      <div>
+        <p class="section-sup reveal">The Method</p>
+        <h2 class="section-title reveal">It's Not Luck.<br/>It's <em class="gold-text">Mathematics.</em></h2>
+        <p class="section-sub reveal" style="margin-bottom:0">Lottery draws aren't purely random. Frequency analysis, hot/cold numbers, and pattern recognition can significantly improve your number selection strategy.</p>
+        <div class="steps">
+          <div class="step-item reveal">
+            <div class="step-number">01</div>
+            <div class="step-content"><h3>Historical Data Analysis</h3><p>Our system has processed over 42,000 historical lottery draws across 15+ major games, identifying statistical patterns invisible to the human eye.</p></div>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-number">02</div>
+            <div class="step-content"><h3>Frequency & Pattern Scoring</h3><p>Each number gets a weighted score based on recency, frequency, gap patterns, and co-occurrence rates with other winning numbers.</p></div>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-number">03</div>
+            <div class="step-content"><h3>Smart Number Generation</h3><p>Our algorithm generates your personalized set of statistically optimized numbers for each upcoming draw — delivered instantly to your dashboard.</p></div>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-number">04</div>
+            <div class="step-content"><h3>Win More, More Often</h3><p>Members using LotteryEdge™ report 3.2x more prize wins on average — from small prizes to life-changing jackpots.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="how-visual reveal">
+        <div class="analysis-label">📊 Live Number Frequency Analysis</div>
+        <div class="bar-row"><div class="bar-num">07</div><div class="bar-track"><div class="bar-fill" style="width:88%"></div></div><div class="bar-pct">88%</div></div>
+        <div class="bar-row"><div class="bar-num">14</div><div class="bar-track"><div class="bar-fill" style="width:82%"></div></div><div class="bar-pct">82%</div></div>
+        <div class="bar-row"><div class="bar-num">23</div><div class="bar-track"><div class="bar-fill" style="width:79%"></div></div><div class="bar-pct">79%</div></div>
+        <div class="bar-row"><div class="bar-num">31</div><div class="bar-track"><div class="bar-fill" style="width:75%"></div></div><div class="bar-pct">75%</div></div>
+        <div class="bar-row"><div class="bar-num">42</div><div class="bar-track"><div class="bar-fill" style="width:71%"></div></div><div class="bar-pct">71%</div></div>
+        <div class="bar-row"><div class="bar-num">03</div><div class="bar-track"><div class="bar-fill" style="width:64%"></div></div><div class="bar-pct">64%</div></div>
+        <div class="bar-row"><div class="bar-num">19</div><div class="bar-track"><div class="bar-fill" style="width:58%"></div></div><div class="bar-pct">58%</div></div>
+        <div class="prediction-box">
+          <div class="pred-label">🎯 This Week's Smart Pick</div>
+          <div class="pred-numbers">
+            <div class="pred-ball">7</div>
+            <div class="pred-ball">14</div>
+            <div class="pred-ball">23</div>
+            <div class="pred-ball">31</div>
+            <div class="pred-ball">42</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINNERS -->
+  <section id="winners">
+    <div style="max-width:1100px;margin:0 auto;">
+      <p class="section-sup reveal">Success Stories</p>
+      <h2 class="section-title reveal">Real Members.<br/>Real <em class="gold-text">Winnings.</em></h2>
+      <p class="section-sub reveal">Thousands of everyday Americans are winning more often using LotteryEdge™. Here are just a few.</p>
+    </div>
+    <div class="winners-grid">
+      <div class="winner-card reveal">
+        <div class="winner-amount">$28,400</div>
+        <div class="winner-date">Powerball · March 2025</div>
+        <div class="winner-quote">"I've played the lottery for 12 years. After two months with LotteryEdge, I hit a second-tier prize. This system is completely different from anything I'd tried before."</div>
+        <div class="winner-author"><div class="winner-avatar">🧔</div><div><div class="winner-name">Robert M.</div><div class="winner-state">Columbus, Ohio</div></div></div>
+      </div>
+      <div class="winner-card reveal">
+        <div class="winner-amount">$52,000</div>
+        <div class="winner-date">Mega Millions · February 2025</div>
+        <div class="winner-quote">"My husband thought I was crazy for trying another system. Now he picks the numbers with me every week. We won twice in the same month. Incredible."</div>
+        <div class="winner-author"><div class="winner-avatar">👩</div><div><div class="winner-name">Susan W.</div><div class="winner-state">Orlando, Florida</div></div></div>
+      </div>
+      <div class="winner-card reveal">
+        <div class="winner-amount">$14,200</div>
+        <div class="winner-date">State Lottery · January 2025</div>
+        <div class="winner-quote">"Retired and on a fixed income. That $14,200 win meant a vacation with my grandkids. I've recommended LotteryEdge to everyone in my seniors group."</div>
+        <div class="winner-author"><div class="winner-avatar">👴</div><div><div class="winner-name">Harold T.</div><div class="winner-state">Sacramento, CA</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section id="what">
+    <div class="what-grid">
+      <div class="package-visual reveal">
+        <div class="package-title">Everything Inside LotteryEdge™</div>
+        <div class="package-sub">Instant access. No waiting. No shipping.</div>
+        <div class="package-items">
+          <div class="pkg-item"><div class="pkg-icon">🤖</div><div><div class="pkg-title">AI Number Generator</div><div class="pkg-desc">Generate statistically optimized picks for any major lottery game, updated before every draw.</div></div></div>
+          <div class="pkg-item"><div class="pkg-icon">📊</div><div><div class="pkg-title">Live Frequency Dashboard</div><div class="pkg-desc">Real-time hot/cold number tracking and pattern analysis for 15+ lottery games.</div></div></div>
+          <div class="pkg-item"><div class="pkg-icon">📧</div><div><div class="pkg-title">Weekly Draw Predictions</div><div class="pkg-desc">Receive your personalized number sets by email before every major draw. Never miss a pick.</div></div></div>
+          <div class="pkg-item"><div class="pkg-icon">📖</div><div><div class="pkg-title">Lottery Strategy Guide</div><div class="pkg-desc">The complete playbook: wheeling systems, budget strategies, and syndicate setup guides.</div></div></div>
+          <div class="pkg-item"><div class="pkg-icon">🎯</div><div><div class="pkg-title">Winning Number Archive</div><div class="pkg-desc">Access to 42,000+ historical draws for self-analysis and strategy refinement.</div></div></div>
+        </div>
+      </div>
+      <div class="what-content">
+        <p class="section-sup reveal">What You Get</p>
+        <h2 class="section-title reveal">Your <em class="gold-text">Complete</em> Winning Arsenal</h2>
+        <p class="section-sub reveal">Everything you need to stop playing random and start playing smart — delivered instantly to your inbox and member dashboard.</p>
+        <div class="features-list">
+          <div class="feature-item reveal"><span class="feature-check">✓</span><div><h4>Works for ALL Major Lotteries</h4><p>Powerball, Mega Millions, Pick 3, Pick 4, Pick 5, Pick 6, Lotto Max, and 12 more games.</p></div></div>
+          <div class="feature-item reveal"><span class="feature-check">✓</span><div><h4>Updated Before Every Draw</h4><p>Numbers regenerate automatically with the latest draw data for maximum accuracy.</p></div></div>
+          <div class="feature-item reveal"><span class="feature-check">✓</span><div><h4>Mobile-Friendly Dashboard</h4><p>Access your picks from any device, anywhere, anytime. Save tickets right from your phone.</p></div></div>
+          <div class="feature-item reveal"><span class="feature-check">✓</span><div><h4>Syndicate Management</h4><p>Organize group play with friends or family to multiply your coverage and share wins.</p></div></div>
+          <div class="feature-item reveal"><span class="feature-check">✓</span><div><h4>Priority Customer Support</h4><p>Our team is available to help you get the most from the system and maximize your wins.</p></div></div>
+        </div>
+        <button class="btn-win" style="margin-top:36px;" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">🍀 Get Instant Access Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div style="text-align:center;">
+      <p class="section-sup reveal">Start Today</p>
+      <h2 class="section-title reveal">Join 127,000+ Smart Players</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">One small investment. A lifetime of smarter picks. Risk-free for 60 days.</p>
+    </div>
+    <div class="pricing-center reveal">
+      <div class="price-main">
+        <div class="price-badge">🏆 Most Popular Package</div>
+        <div class="was-price">Regular Price: $97/month</div>
+        <div class="now-label">Today Only — One-Time Payment</div>
+        <div class="price-big">$27</div>
+        <div class="price-note">Full access. Forever. No monthly fees.</div>
+        <button class="btn-win-big" onclick="alert('Replace with your affiliate link!')">🍀 Yes! I Want to Win Smarter →</button>
+        <div class="included-list">
+          <div class="inc-item"><span class="inc-check">✓</span> AI Number Generator — All 15+ Lotteries</div>
+          <div class="inc-item"><span class="inc-check">✓</span> Live Frequency Dashboard & Hot/Cold Tracker</div>
+          <div class="inc-item"><span class="inc-check">✓</span> Weekly Draw Predictions via Email</div>
+          <div class="inc-item"><span class="inc-check">✓</span> Full Lottery Strategy Guide (Value: $47)</div>
+          <div class="inc-item"><span class="inc-check">✓</span> 42,000+ Historical Draw Archive</div>
+          <div class="inc-item"><span class="inc-check">✓</span> Syndicate Manager + Priority Support</div>
+          <div class="inc-item"><span class="inc-check">✓</span> Lifetime Updates — Always Fresh Data</div>
+        </div>
+        <div class="guarantee-stripe">🛡️ 60-Day Money-Back Guarantee — Zero Risk. Full Refund. No Questions Asked.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div style="max-width:720px;margin:0 auto;text-align:center;margin-bottom:48px;">
+      <p class="section-sup reveal">FAQ</p>
+      <h2 class="section-title reveal">Your Questions Answered</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Does this guarantee I'll win the jackpot? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">No system can guarantee a jackpot. LotteryEdge™ is a statistical analysis tool that improves your number selection strategy based on historical data and frequency patterns. It increases your chances of smaller prizes while giving you better-informed picks for larger draws.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Which lotteries does it work for? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">LotteryEdge™ supports Powerball, Mega Millions, Pick 3, Pick 4, Pick 5, Pick 6, Lotto Max, EuroMillions, and 7 more major lottery games. We add new games regularly based on member requests.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Is this a one-time payment or subscription? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">Today's special offer is a one-time payment of $27 for lifetime access. No recurring charges, no monthly fees. You own it forever and receive all future updates at no cost.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What if I'm not satisfied? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">You're fully covered by our 60-day money-back guarantee. If you're not completely happy for any reason, just email us within 60 days and we'll issue a full refund — no questions, no hassle.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I receive my picks? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">After purchase you receive immediate access to your member dashboard. You can also opt in to receive weekly pick emails before every major draw — so you never miss an upcoming lottery.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">🍀 LotteryEdge™</div>
+        <p class="footer-tagline">AI-powered lottery strategy system for smarter, data-driven number selection.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#winners">Winner Stories</a></li>
+          <li><a href="#what">What's Inside</a></li>
+          <li><a href="#pricing">Get Access</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LotteryEdge™. All Rights Reserved.</p>
+      <div class="disclaimer">
+        DISCLAIMER: LotteryEdge™ is a statistical analysis and entertainment software. It does not guarantee lottery wins or any specific financial outcome. Lottery games are games of chance. Past statistical patterns do not guarantee future results. Please play responsibly and within your budget. This product is intended for entertainment and informational purposes only. Results mentioned are not typical and represent exceptional outcomes. Individual results will vary significantly.
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA -->
+  <button class="sticky-cta" id="sticky-cta" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+    🍀 Get Lifetime Access for Just $27 — 60-Day Guarantee!
+  </button>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 60);
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    reveals.forEach(el => obs.observe(el));
+
+    const sticky = document.getElementById('sticky-cta');
+    window.addEventListener('scroll', () => sticky.classList.toggle('visible', window.scrollY > 400));
+
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const toggle = btn.querySelector('.faq-toggle');
+      answer.classList.toggle('open');
+      toggle.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
